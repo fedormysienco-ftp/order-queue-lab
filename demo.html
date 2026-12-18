@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Очередь интернет-заказов</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:4vw 5vw;background:#f4f6fa;color:#17283f;font:16px/1.45 'Segoe UI',sans-serif;max-width:1220px}
+header{color:#006d68;font-size:13px;font-weight:700;letter-spacing:1.6px}
+h1{font-size:clamp(28px,4vw,48px);letter-spacing:-.04em;margin:.2em 0}
+p{color:#435166}main{display:grid;grid-template-columns: minmax(280px,2fr) minmax(410px,3fr);gap:22px}
+section{background:white;border:1px solid #d5dee9;border-radius:12px;padding:20px;overflow:auto}
+h2{font-size:20px;margin:0 0 16px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:9px 5px;text-align:right;border-bottom:1px solid #e8ecf1}
+td:first-child,th:first-child{text-align:left}th{font-size:13px;color:#526682}
+input{max-width:72px;width:100%;text-align:right;padding:5px;border:1px solid #bccadb;border-radius:4px;font:inherit}
+button{color:white;background:#006860;border:0;padding:12px 19px;font:inherit;font-weight:600;cursor:pointer;border-radius:7px;margin:16px 10px 0 0}
+button+button{color:#244258;background:#e8eef5}.late{color:#992e08;background:#fff2e5;font-weight:bold}
+#total{font-weight:600;color:#005d58;background:#e6f4f0;border-radius:6px;padding:12px}#notice{font-size:15px}
+@media(max-width:850px){main{grid-template-columns:1fr}section{padding:13px}}
+</style>
+<header>УЧЕБНЫЙ СТЕНД &nbsp; / &nbsp; ОДИН ПОСТ СБОРКИ</header>
+<h1>Очередь интернет-заказов</h1>
+<p>Укажите время сборки и срок готовности в минутах от начала смены. Исходный порядок совпадает с порядком приёма.</p>
+<main><section><h2>Пакет заказов</h2><form id="form"><table><thead><tr><th>Код</th><th>Сборка, мин</th><th>Срок, мин</th></tr></thead><tbody id="data"></tbody></table>
+<button>Пересчитать</button><button type="button" id="reset">Сбросить</button></form></section>
+<section aria-live="polite"><h2>Рекомендация оператору</h2><p id="total"></p>
+<table><thead><tr><th>Код</th><th>Место</th><th>Срок</th><th>Финиш</th><th>Опоздание</th></tr></thead><tbody id="out"></tbody></table>
+<p id="notice"></p></section></main>
+<script>
+const $=id=>document.getElementById(id);
+async function update(e){
+ if(e)e.preventDefault();
+ const rows=[...$('data').rows].map(tr=>({id:tr.cells[0].textContent,minutes:+tr.cells[1].firstChild.value,due:+tr.cells[2].firstChild.value}));
+ $('out').replaceChildren();$('notice').textContent='';$('total').textContent='Расчёт…';
+ try{
+ const r=await fetch('/plan',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(rows)});
+ if(!r.ok)throw Error();
+ const {fifo,plan}=await r.json();
+ $('total').textContent='Опозданий '+fifo.late_count+' → '+plan.late_count+' · максимальная задержка '+fifo.max_delay+' → '+plan.max_delay+' мин';
+ for(const item of plan.jobs){
+ const tr=$('out').insertRow(); if(item.late)tr.className='late';
+ for(const k of ['id','pos','due','finish','late']) tr.insertCell().textContent=item[k];
+ }
+ const risk=plan.jobs.filter(j=>j.late).map(j=>j.id);
+ $('notice').textContent=risk.length?'Проверить '+risk.join(', ')+'. Оцените второй пост сборки или согласуйте новый срок. Программа не меняет обещание покупателю.':'Все заказы укладываются в заданные сроки.';
+ }catch{$('total').textContent='Ошибка расчёта. Проверьте ввод и доступность сервиса.'}
+}
+async function load(){
+ $('data').replaceChildren();
+ for(const j of await (await fetch('/sample')).json()){
+ const tr=$('data').insertRow();tr.insertCell().textContent=j.id;
+ for(const k of ['minutes','due']){
+ const i=document.createElement('input');i.type='number';i.min=1;i.max=10080;i.required=true;i.value=j[k];
+ i.setAttribute('aria-label',j.id+(k==='minutes'?' сборка':' срок'));tr.insertCell().append(i);
+ }}
+ await update();
+}
+$('form').onsubmit=update;$('reset').onclick=load;load().catch(()=>$('total').textContent='Запустите service.py и откройте http://127.0.0.1:8080/');
+</script></html>
