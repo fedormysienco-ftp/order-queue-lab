@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="656" viewBox="0 0 1040 656" font-family="Arial, sans-serif"><rect width="100%" height="100%" fill="white"/>
+<rect x="20.0" y="23.0" width="328" height="104" rx="13" fill="#eef3f8" stroke="#162D43" stroke-width="2.5"/>
+<text x="184" y="69.36500000000001" font-size="23" fill="#162D43" text-anchor="middle" font-weight="400">Браузер оператора</text>
+<text x="184" y="96.275" font-size="23" fill="#162D43" text-anchor="middle" font-weight="400">demo.html</text>
+<rect x="677.5" y="23.0" width="339" height="104" rx="13" fill="#eef3f8" stroke="#162D43" stroke-width="2.5"/>
+<text x="847" y="69.36500000000001" font-size="23" fill="#162D43" text-anchor="middle" font-weight="400">Файл заказов</text>
+<text x="847" y="96.275" font-size="23" fill="#162D43" text-anchor="middle" font-weight="400">sample.json</text>
+<rect x="20.0" y="211.0" width="328" height="98" rx="13" fill="white" stroke="#162D43" stroke-width="2.5"/>
+<text x="184" y="254.60999999999999" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">Nginx   ·   порт 8088</text>
+<text x="184" y="280.35" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">распределение запросов</text>
+<rect x="677.5" y="211.0" width="339" height="98" rx="13" fill="white" stroke="#162D43" stroke-width="2.5"/>
+<text x="847" y="254.60999999999999" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">Командная строка</text>
+<text x="847" y="280.35" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">planner.py --db</text>
+<polyline points="184,127 184,211" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(184 211) rotate(90.0)"/>
+<text x="319" y="173.48" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">POST /plan</text>
+<polyline points="847,127 847,211" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(847 211) rotate(90.0)"/>
+<text x="909" y="174.48" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">JSON</text>
+<rect x="20.0" y="390.0" width="328" height="124" rx="13" fill="#e5f4f1" stroke="#046862" stroke-width="2.5"/>
+<text x="184" y="433.74" font-size="22" fill="#046862" text-anchor="middle" font-weight="400">Реплики A и B</text>
+<text x="184" y="459.48" font-size="22" fill="#046862" text-anchor="middle" font-weight="400">service.py  ·  порт 8080</text>
+<text x="184" y="485.22" font-size="22" fill="#046862" text-anchor="middle" font-weight="400">без записи на диск</text>
+<polyline points="184,309 184,390" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(184 390) rotate(90.0)"/>
+<text x="273" y="355.48" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">HTTP</text>
+<rect x="399.0" y="390.0" width="310" height="124" rx="13" fill="#e5f4f1" stroke="#046862" stroke-width="2.5"/>
+<text x="554" y="433.74" font-size="22" fill="#046862" text-anchor="middle" font-weight="400">Модуль planner.py</text>
+<text x="554" y="459.48" font-size="22" fill="#046862" text-anchor="middle" font-weight="400">проверка и расчёт</text>
+<text x="554" y="485.22" font-size="22" fill="#046862" text-anchor="middle" font-weight="400">порядка сборки</text>
+<polyline points="348,452 399,452" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(399 452) rotate(0.0)"/>
+<polyline points="554,390 554,260 677.5,260" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(677.5 260) rotate(0.0)"/>
+<polyline points="677.5,284 595,284 595,390" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(595 390) rotate(90.0)"/>
+<rect x="745.5" y="390.0" width="277" height="124" rx="13" fill="#eef3f8" stroke="#162D43" stroke-width="2.5"/>
+<text x="884" y="433.74" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">SQLite</text>
+<text x="884" y="459.48" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">снимки расчёта</text>
+<text x="884" y="485.22" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">и позиции</text>
+<polyline points="884,309 884,390" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(884 390) rotate(90.0)"/>
+<text x="952" y="357.14" font-size="21" fill="#162D43" text-anchor="middle" font-weight="400">Запись</text>
+<rect x="20.0" y="550.0" width="328" height="90" rx="13" fill="white" stroke="#162D43" stroke-width="2.5"/>
+<text x="184" y="589.61" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">Контроль работы</text>
+<text x="184" y="615.35" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">/health и /metrics</text>
+<polyline points="184,514 184,550" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(184 550) rotate(90.0)"/>
+<rect x="432.0" y="550.0" width="564" height="90" rx="13" fill="white" stroke="#162D43" stroke-width="2.5"/>
+<text x="714" y="589.855" font-size="21" fill="#162D43" text-anchor="middle" font-weight="400">PostgreSQL 18   ·   отдельная проверка SQL</text>
+<text x="714" y="614.425" font-size="21" fill="#162D43" text-anchor="middle" font-weight="400">и проект общего хранилища</text>
+</svg>

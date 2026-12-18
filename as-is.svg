@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560" font-family="Arial, sans-serif"><rect width="100%" height="100%" fill="white"/>
+<rect x="3" y="3" width="1034" height="289" rx="0" fill="white" stroke="#162D43" stroke-width="2"/>
+<rect x="3" y="3" width="60" height="289" rx="0" fill="#eef3f8" stroke="#162D43" stroke-width="2"/>
+<g transform="translate(33 147.5) rotate(-90)">
+<text x="0" y="7.48" font-size="22" fill="#162D43" text-anchor="middle" font-weight="700">Оператор</text>
+</g>
+<rect x="3" y="292" width="1034" height="264" rx="0" fill="white" stroke="#162D43" stroke-width="2"/>
+<rect x="3" y="292" width="60" height="264" rx="0" fill="#eef3f8" stroke="#162D43" stroke-width="2"/>
+<g transform="translate(33 424.0) rotate(-90)">
+<text x="0" y="7.48" font-size="22" fill="#162D43" text-anchor="middle" font-weight="700">Склад</text>
+</g>
+<circle cx="106" cy="98" r="18" stroke="#162D43" stroke-width="2.6" fill="white"/>
+<text x="118" y="151.8" font-size="20" fill="#162D43" text-anchor="middle" font-weight="400">Заказ</text>
+<rect x="168.0" y="54.0" width="174" height="88" rx="13" fill="white" stroke="#162D43" stroke-width="2.5"/>
+<text x="255" y="92.855" font-size="21" fill="#162D43" text-anchor="middle" font-weight="400">Принять заказ,</text>
+<text x="255" y="117.425" font-size="21" fill="#162D43" text-anchor="middle" font-weight="400">сверить запас</text>
+<polyline points="124,98 168,98" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(168 98) rotate(0.0)"/>
+<polyline points="342,98 402,98" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(402 98) rotate(0.0)"/>
+<path d="M402,98 l32,-32 32,32 -32,32 Z" stroke="#162D43" stroke-width="2.5" fill="white"/>
+<polyline points="424,108 444,88" stroke="#162D43" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<polyline points="424,88 444,108" stroke="#162D43" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<text x="434" y="46.14" font-size="21" fill="#162D43" text-anchor="middle" font-weight="700">Есть товар?</text>
+<polyline points="434,130 434,220 530,220" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(530 220) rotate(0.0)"/>
+<text x="471" y="203.8" font-size="20" fill="#162D43" text-anchor="middle" font-weight="400">Нет</text>
+<rect x="530.0" y="182.0" width="238" height="76" rx="13" fill="#fff1e5" stroke="#893b1e" stroke-width="2.5"/>
+<text x="649" y="214.85500000000002" font-size="21" fill="#893b1e" text-anchor="middle" font-weight="400">Сообщить клиенту</text>
+<text x="649" y="239.425" font-size="21" fill="#893b1e" text-anchor="middle" font-weight="400">об отсутствии</text>
+<polyline points="768,220 924,220" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(924 220) rotate(0.0)"/>
+<circle cx="944" cy="220" r="18" stroke="#162D43" stroke-width="6" fill="white"/>
+<text x="936" y="270.46" font-size="19" fill="#162D43" text-anchor="middle" font-weight="400">Отложен</text>
+<polyline points="466,98 545,98" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(545 98) rotate(0.0)"/>
+<text x="504" y="81.8" font-size="20" fill="#162D43" text-anchor="middle" font-weight="400">Да</text>
+<rect x="545.0" y="54.0" width="210" height="88" rx="13" fill="white" stroke="#162D43" stroke-width="2.5"/>
+<text x="650" y="92.61" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">Поставить в</text>
+<text x="650" y="118.35000000000001" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">конец очереди</text>
+<polyline points="755,98 849,98 849,325 750,325 750,344" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(750 344) rotate(90.0)"/>
+<text x="332" y="404.91" font-size="23" fill="#162D43" text-anchor="middle" font-weight="400">Сроки проверяются вручную.</text>
+<text x="332" y="431.82" font-size="23" fill="#162D43" text-anchor="middle" font-weight="400">Риск опоздания становится</text>
+<text x="332" y="458.72999999999996" font-size="23" fill="#162D43" text-anchor="middle" font-weight="400">виден при сборке.</text>
+<rect x="665.0" y="344.0" width="170" height="82" rx="13" fill="#e5f4f1" stroke="#046862" stroke-width="2.5"/>
+<text x="750" y="379.61" font-size="22" fill="#046862" text-anchor="middle" font-weight="400">Собрать и</text>
+<text x="750" y="405.35" font-size="22" fill="#046862" text-anchor="middle" font-weight="400">проверить</text>
+<rect x="665.0" y="464.0" width="170" height="76" rx="13" fill="white" stroke="#162D43" stroke-width="2.5"/>
+<text x="750" y="496.61" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">Передать</text>
+<text x="750" y="522.35" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">в доставку</text>
+<polyline points="750,426 750,464" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(750 464) rotate(90.0)"/>
+<polyline points="835,502 924,502" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(924 502) rotate(0.0)"/>
+<circle cx="944" cy="502" r="18" stroke="#162D43" stroke-width="6" fill="white"/>
+<text x="937" y="542.46" font-size="19" fill="#162D43" text-anchor="middle" font-weight="400">Передан</text>
+</svg>

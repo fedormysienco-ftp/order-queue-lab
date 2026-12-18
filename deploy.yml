@@ -1,0 +1,27 @@
+---
+- name: Stage a local order planning lab
+  hosts: localhost
+  gather_facts: false
+  vars:
+    stage: "{{ playbook_dir }}/staged"
+  tasks:
+    - name: Create the lab folder
+      ansible.builtin.file:
+        path: "{{ stage }}"
+        state: directory
+        mode: "0755"
+    - name: Copy runtime and deployment files
+      ansible.builtin.copy:
+        src: "{{ playbook_dir }}/{{ item }}"
+        dest: "{{ stage }}/{{ item }}"
+        mode: "0644"
+      loop:
+        - planner.py
+        - sample.json
+        - schema.sql
+        - service.py
+        - demo.html
+        - compose.yaml
+        - Dockerfile
+        - nginx.conf
+        - verify_proxy.py

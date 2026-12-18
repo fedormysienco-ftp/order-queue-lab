@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="670" viewBox="0 0 1040 670" font-family="Arial, sans-serif"><rect width="100%" height="100%" fill="white"/>
+<rect x="8" y="15" width="418" height="145" rx="0" fill="white" stroke="#162D43" stroke-width="2"/>
+<rect x="8" y="15" width="418" height="57" rx="0" fill="#162D43" stroke="#162D43" stroke-width="2"/>
+<text x="24" y="51.82" font-size="23" fill="white" text-anchor="start" font-weight="700">run   /   Пакет расчёта</text>
+<text x="23" y="104.14" font-size="21" fill="#046862" text-anchor="start" font-weight="400">PK   run_id</text>
+<text x="23" y="139.14" font-size="21" fill="#162D43" text-anchor="start" font-weight="400">rule_version  ·  версия правил</text>
+<rect x="601" y="15" width="430" height="250" rx="0" fill="white" stroke="#162D43" stroke-width="2"/>
+<rect x="601" y="15" width="430" height="57" rx="0" fill="#162D43" stroke="#162D43" stroke-width="2"/>
+<text x="617" y="51.82" font-size="23" fill="white" text-anchor="start" font-weight="700">job   /   Заказ в пакете</text>
+<text x="616" y="104.14" font-size="21" fill="#046862" text-anchor="start" font-weight="400">PK, FK   run_id</text>
+<text x="616" y="139.14" font-size="21" fill="#046862" text-anchor="start" font-weight="400">PK   code  ·  код заказа</text>
+<text x="616" y="174.14" font-size="21" fill="#162D43" text-anchor="start" font-weight="400">arrival  ·  порядок приёма</text>
+<text x="616" y="209.14" font-size="21" fill="#162D43" text-anchor="start" font-weight="400">minutes  ·  длительность</text>
+<text x="616" y="244.14" font-size="21" fill="#162D43" text-anchor="start" font-weight="400">due  ·  срок готовности</text>
+<rect x="601" y="365" width="430" height="250" rx="0" fill="white" stroke="#162D43" stroke-width="2"/>
+<rect x="601" y="365" width="430" height="57" rx="0" fill="#162D43" stroke="#162D43" stroke-width="2"/>
+<text x="617" y="401.82" font-size="23" fill="white" text-anchor="start" font-weight="700">slot   /   Позиция в плане</text>
+<text x="616" y="454.14" font-size="21" fill="#046862" text-anchor="start" font-weight="400">PK, FK   run_id</text>
+<text x="616" y="489.14" font-size="21" fill="#046862" text-anchor="start" font-weight="400">PK, FK   code</text>
+<text x="616" y="524.14" font-size="21" fill="#162D43" text-anchor="start" font-weight="400">pos  ·  место в очереди</text>
+<text x="616" y="559.14" font-size="21" fill="#162D43" text-anchor="start" font-weight="400">finish  ·  время готовности</text>
+<text x="616" y="594.14" font-size="21" fill="#162D43" text-anchor="start" font-weight="400">delay  ·  задержка</text>
+<rect x="8" y="365" width="418" height="180" rx="0" fill="white" stroke="#162D43" stroke-width="2"/>
+<rect x="8" y="365" width="418" height="57" rx="0" fill="#162D43" stroke="#162D43" stroke-width="2"/>
+<text x="24" y="401.82" font-size="23" fill="white" text-anchor="start" font-weight="700">review   /   Решение оператора</text>
+<text x="23" y="454.14" font-size="21" fill="#046862" text-anchor="start" font-weight="400">PK, FK   run_id</text>
+<text x="23" y="489.14" font-size="21" fill="#046862" text-anchor="start" font-weight="400">PK, FK   code</text>
+<text x="23" y="524.14" font-size="21" fill="#162D43" text-anchor="start" font-weight="400">decision  ·  код решения</text>
+<polyline points="426,103 601,103" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<text x="454" y="86.48" font-size="22" fill="#162D43" text-anchor="middle" font-weight="700">1</text>
+<text x="555" y="86.48" font-size="22" fill="#162D43" text-anchor="middle" font-weight="700">0..N</text>
+<polyline points="815,265 815,365" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<text x="841" y="293.48" font-size="22" fill="#162D43" text-anchor="middle" font-weight="700">1</text>
+<text x="866" y="347.48" font-size="22" fill="#162D43" text-anchor="middle" font-weight="700">0..1</text>
+<polyline points="426,462 601,462" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<text x="478" y="446.48" font-size="22" fill="#162D43" text-anchor="middle" font-weight="700">0..1</text>
+<text x="575" y="446.48" font-size="22" fill="#162D43" text-anchor="middle" font-weight="700">1</text>
+<text x="217" y="240.60999999999999" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">PK — первичный ключ</text>
+<text x="217" y="266.35" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">FK — внешний ключ</text>
+<text x="520" y="651.48" font-size="22" fill="#162D43" text-anchor="middle" font-weight="700">Составной ключ заказа состоит из run_id и code.</text>
+</svg>

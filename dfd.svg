@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="606" viewBox="0 0 1040 606" font-family="Arial, sans-serif"><rect width="100%" height="100%" fill="white"/>
+<rect x="15" y="192" width="218" height="122" rx="0" fill="white" stroke="#162D43" stroke-width="2"/>
+<text x="124" y="247.12" font-size="24" fill="#162D43" text-anchor="middle" font-weight="700">Система</text>
+<text x="124" y="275.20000000000005" font-size="24" fill="#162D43" text-anchor="middle" font-weight="700">магазина</text>
+<rect x="360.0" y="181.0" width="310" height="146" rx="13" fill="#e5f4f1" stroke="#046862" stroke-width="2.5"/>
+<text x="515" y="234.08" font-size="24" fill="#046862" text-anchor="middle" font-weight="400">1   Проверка данных</text>
+<text x="515" y="262.16" font-size="24" fill="#046862" text-anchor="middle" font-weight="400">и планирование</text>
+<text x="515" y="290.24" font-size="24" fill="#046862" text-anchor="middle" font-weight="400">сборки</text>
+<rect x="810" y="192" width="210" height="122" rx="0" fill="white" stroke="#162D43" stroke-width="2"/>
+<text x="915" y="260.82" font-size="23" fill="#162D43" text-anchor="middle" font-weight="700">Оператор</text>
+<polyline points="233,251 360,251" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(360 251) rotate(0.0)"/>
+<text x="295" y="200.10000000000002" font-size="20" fill="#162D43" text-anchor="middle" font-weight="400">Заказы,</text>
+<text x="295" y="223.5" font-size="20" fill="#162D43" text-anchor="middle" font-weight="400">сроки</text>
+<polyline points="670,251 810,251" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(810 251) rotate(0.0)"/>
+<text x="740" y="200.10000000000002" font-size="20" fill="#162D43" text-anchor="middle" font-weight="400">План,</text>
+<text x="740" y="223.5" font-size="20" fill="#162D43" text-anchor="middle" font-weight="400">риск</text>
+<rect x="291" y="12" width="448" height="81" rx="0" fill="#eef3f8" stroke="none" stroke-width="2"/>
+<polyline points="291,12 739,12" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<polyline points="291,93 739,93" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<text x="515.0" y="60.480000000000004" font-size="22" fill="#162D43" text-anchor="middle" font-weight="700">D1   Пакеты и заказы</text>
+<polyline points="515,181 515,93" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(515 93) rotate(-90.0)"/>
+<text x="614" y="143.8" font-size="20" fill="#162D43" text-anchor="middle" font-weight="400">Код и версия</text>
+<rect x="18" y="474" width="426" height="81" rx="0" fill="#eef3f8" stroke="none" stroke-width="2"/>
+<polyline points="18,474 444,474" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<polyline points="18,555 444,555" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<text x="231.0" y="522.48" font-size="22" fill="#162D43" text-anchor="middle" font-weight="700">D2   Позиции очереди</text>
+<polyline points="438,327 438,395 225,395 225,474" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(225 474) rotate(90.0)"/>
+<text x="263" y="376.14" font-size="21" fill="#162D43" text-anchor="middle" font-weight="400">Время готовности</text>
+<rect x="602.5" y="355.5" width="267" height="95" rx="13" fill="white" stroke="#162D43" stroke-width="2.5"/>
+<text x="736" y="397.61" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">2   Регистрация</text>
+<text x="736" y="423.35" font-size="22" fill="#162D43" text-anchor="middle" font-weight="400">решения</text>
+<polyline points="915,314 915,339 843,339 843,355.5" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(843 355.5) rotate(90.0)"/>
+<text x="948" y="367.46" font-size="19" fill="#162D43" text-anchor="middle" font-weight="400">Выбор</text>
+<polyline points="444,516 552,516 552,403 602.5,403" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(602.5 403) rotate(0.0)"/>
+<text x="498" y="494.8" font-size="20" fill="#162D43" text-anchor="middle" font-weight="400">Код</text>
+<rect x="603" y="511" width="417" height="81" rx="0" fill="#eef3f8" stroke="none" stroke-width="2"/>
+<polyline points="603,511 1020,511" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<polyline points="603,592 1020,592" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<text x="811.5" y="559.48" font-size="22" fill="#162D43" text-anchor="middle" font-weight="700">D3   Решения</text>
+<polyline points="736,450.5 736,511" stroke="#162D43" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path d="M0,0 L-13,-6 L-13,6 Z" fill="#162D43" transform="translate(736 511) rotate(90.0)"/>
+<text x="864" y="486.8" font-size="20" fill="#162D43" text-anchor="middle" font-weight="400">Решение по коду</text>
+</svg>
